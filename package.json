@@ -1,6 +1,7 @@
 {
   "name": "neurojs",
   "version": "2.0.0",
+  "workspaces": ["packages/*"],
   "description": "A modular and modern deep-learning library for JavaScript designed to solve supervised and unsupervised problems.",
   "main": "index.js",
   "directories": {
